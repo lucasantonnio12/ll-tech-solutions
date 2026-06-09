@@ -1,0 +1,124 @@
+{
+  "nav": {
+    "services": "Services",
+    "about": "About Us",
+    "portfolio": "Portfolio",
+    "contact": "Contact"
+  },
+  "hero": {
+    "badge": "Professional Development",
+    "title": "We turn ideas into",
+    "titleHighlight": "digital solutions",
+    "subtitle": "Experts in Java, Spring Boot, Mobile, and IoT. We deliver robust, scalable, and modern systems for your business.",
+    "cta_contact": "Get in Touch",
+    "cta_projects": "View Projects"
+  },
+  "services": {
+    "badge": "What we do",
+    "title": "Our Services",
+    "subtitle": "End-to-end solutions from back-end to front-end, from server to mobile.",
+    "items": [
+      {
+        "title": "Java APIs & Back-end",
+        "description": "Development of robust REST APIs with Java, Spring Boot and microservices-oriented architecture."
+      },
+      {
+        "title": "Mobile Applications",
+        "description": "Native and cross-platform apps with Flutter for Android and iOS with high performance."
+      },
+      {
+        "title": "Full Stack Web Systems",
+        "description": "Complete web applications with React on the front-end and Java on the back-end, integrated and scalable."
+      },
+      {
+        "title": "IoT & Automation",
+        "description": "Internet of Things projects, hardware integration and industrial process automation."
+      },
+      {
+        "title": "Technical Consulting",
+        "description": "Systems analysis, architecture review, code review and technical guidance for teams."
+      },
+      {
+        "title": "Maintenance & Evolution",
+        "description": "Corrective and evolutionary maintenance of legacy systems, modernization and code refactoring."
+      }
+    ]
+  },
+  "about": {
+    "badge": "Who we are",
+    "title": "The team behind",
+    "titleHighlight": "LL Tech Solutions",
+    "subtitle": "Two developers passionate about technology, united to deliver top-level solutions.",
+    "lucas": {
+      "role": "Tech Lead & Full Stack Developer",
+      "bio": "Tech Lead with solid experience in Java Full Stack and mobile projects. Graduated in Systems Analysis and Development, has built professional apps from scratch — including a complete class scheduling system. Passionate about software architecture and best practices.",
+      "skills": ["Java", "Spring Boot", "Mobile", "SQL"]
+    },
+    "luan": {
+      "role": "Full Stack Analyst Developer",
+      "bio": "Full Stack Analyst Developer with extensive experience in Java, Flutter and IoT. Worked on mobile projects, embedded systems and automation. Masters the complete development cycle, from back-end with Spring to front-end with React.",
+      "skills": ["Java", "Spring Boot", "Flutter", "IoT", "React", "SQL"]
+    }
+  },
+  "portfolio": {
+    "badge": "Our work",
+    "title": "Project Portfolio",
+    "subtitle": "Some of the projects we developed with dedication and technical quality.",
+    "viewProject": "View Project",
+    "projects": [
+      {
+        "title": "Class Scheduling App",
+        "author": "Lucas",
+        "description": "Complete mobile app for professional class scheduling. System with student and teacher registration, scheduling, notifications and admin dashboard.",
+        "tags": ["Mobile", "Java", "Spring Boot", "React Native"]
+      },
+      {
+        "title": "Industrial IoT Project",
+        "author": "Luan",
+        "description": "Automation and monitoring system with IoT for industrial environments. Sensor integration, real-time dashboard and automatic alerts.",
+        "tags": ["IoT", "Java", "Flutter", "Hardware"]
+      },
+      {
+        "title": "Corporate Full Stack System",
+        "author": "Lucas & Luan",
+        "description": "Complete full stack application with Spring Boot back-end, React front-end and integrated mobile module. Scalable architecture with REST APIs and secure authentication.",
+        "tags": ["Spring Boot", "React", "Mobile", "Java"]
+      },
+      {
+        "title": "Public Education System",
+        "author": "Lucas & Luan",
+        "description": "Large-scale project for public state school networks, spanning multiple Brazilian states. Robust solution serving thousands of users.",
+        "tags": ["Java", "Spring Boot", "React", "Mobile"]
+      }
+    ]
+  },
+  "differentials": {
+    "badge": "Why choose us",
+    "title": "Our Differentials",
+    "subtitle": "More than code — we deliver results.",
+    "items": [
+      { "title": "5+ Years of Experience", "description": "Real production projects with solutions that work." },
+      { "title": "Quality Code", "description": "Clean, documented code following best practices." },
+      { "title": "On-time Delivery", "description": "Commitment to timelines and constant communication." },
+      { "title": "Active Communication", "description": "Frequent updates and transparency at every step." },
+      { "title": "Post-delivery Support", "description": "Follow-up after delivery to ensure your success." },
+      { "title": "Client-focused", "description": "We understand your business to deliver the right solution." }
+    ]
+  },
+  "contact": {
+    "badge": "Let's work together",
+    "title": "Get in Touch",
+    "subtitle": "Have a project in mind? We'd love to hear about it. Send us a message and we'll get back to you within 24 hours.",
+    "name": "Your name",
+    "email": "Your email",
+    "message": "Describe your project...",
+    "send": "Send Message",
+    "sending": "Sending...",
+    "success": "Message sent successfully! We'll get back to you soon.",
+    "error": "Error sending. Please try again later."
+  },
+  "footer": {
+    "description": "Transforming ideas into top-level digital solutions.",
+    "rights": "All rights reserved."
+  }
+}

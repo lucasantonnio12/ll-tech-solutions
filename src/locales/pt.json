@@ -1,0 +1,124 @@
+{
+  "nav": {
+    "services": "Serviços",
+    "about": "Sobre Nós",
+    "portfolio": "Portfólio",
+    "contact": "Contato"
+  },
+  "hero": {
+    "badge": "Desenvolvimento Profissional",
+    "title": "Transformamos ideias em",
+    "titleHighlight": "soluções digitais",
+    "subtitle": "Especialistas em Java, Spring Boot, Mobile e IoT. Entregamos sistemas robustos, escaláveis e modernos para o seu negócio.",
+    "cta_contact": "Entrar em Contato",
+    "cta_projects": "Ver Projetos"
+  },
+  "services": {
+    "badge": "O que fazemos",
+    "title": "Nossos Serviços",
+    "subtitle": "Soluções completas do back-end ao front-end, do servidor ao mobile.",
+    "items": [
+      {
+        "title": "APIs & Back-end Java",
+        "description": "Desenvolvimento de APIs REST robustas com Java, Spring Boot e arquitetura orientada a microsserviços."
+      },
+      {
+        "title": "Aplicativos Mobile",
+        "description": "Apps nativos e multiplataforma com Flutter para Android e iOS com alta performance."
+      },
+      {
+        "title": "Sistemas Web Full Stack",
+        "description": "Aplicações web completas com React no front-end e Java no back-end, integradas e escaláveis."
+      },
+      {
+        "title": "IoT & Automação",
+        "description": "Projetos de Internet das Coisas, integração com hardware e automação de processos industriais."
+      },
+      {
+        "title": "Consultoria Técnica",
+        "description": "Análise de sistemas, revisão de arquitetura, code review e orientação técnica para equipes."
+      },
+      {
+        "title": "Manutenção & Evolução",
+        "description": "Manutenção corretiva e evolutiva de sistemas legados, modernização e refatoração de código."
+      }
+    ]
+  },
+  "about": {
+    "badge": "Quem somos",
+    "title": "A dupla por trás da",
+    "titleHighlight": "LL Tech Solutions",
+    "subtitle": "Dois desenvolvedores apaixonados por tecnologia, unidos para entregar soluções de alto nível.",
+    "lucas": {
+      "role": "Tech Lead & Full Stack Developer",
+      "bio": "Tech Lead com sólida experiência em Java Full Stack e projetos mobile. Formado em Análise e Desenvolvimento de Sistemas, já criou aplicativos profissionais do zero — incluindo um sistema completo de marcação de aulas. Apaixonado por arquitetura de software e boas práticas.",
+      "skills": ["Java", "Spring Boot", "Mobile", "SQL"]
+    },
+    "luan": {
+      "role": "Analista Desenvolvedor Full Stack",
+      "bio": "Analista Desenvolvedor Full Stack com ampla experiência em Java, Flutter e IoT. Atuou em projetos mobile, sistemas embarcados e automação. Domina o ciclo completo de desenvolvimento, do back-end com Spring ao front-end com React.",
+      "skills": ["Java", "Spring Boot", "Flutter", "IoT", "React", "SQL"]
+    }
+  },
+  "portfolio": {
+    "badge": "Nossos trabalhos",
+    "title": "Portfólio de Projetos",
+    "subtitle": "Alguns dos projetos que desenvolvemos com dedicação e qualidade técnica.",
+    "viewProject": "Ver Projeto",
+    "projects": [
+      {
+        "title": "App de Marcação de Aulas",
+        "author": "Lucas",
+        "description": "Aplicativo mobile completo para agendamento profissional de aulas. Sistema com cadastro de alunos, professores, agendamento, notificações e painel administrativo.",
+        "tags": ["Mobile", "Java", "Spring Boot", "React Native"]
+      },
+      {
+        "title": "Projeto IoT Industrial",
+        "author": "Luan",
+        "description": "Sistema de automação e monitoramento com IoT para ambientes industriais. Integração de sensores, dashboard em tempo real e alertas automáticos.",
+        "tags": ["IoT", "Java", "Flutter", "Hardware"]
+      },
+      {
+        "title": "Sistema Full Stack Corporativo",
+        "author": "Lucas & Luan",
+        "description": "Aplicação full stack completa com back-end em Spring Boot, front-end em React e módulo mobile integrado. Arquitetura escalável com APIs REST e autenticação segura.",
+        "tags": ["Spring Boot", "React", "Mobile", "Java"]
+      },
+      {
+        "title": "Sistema de Educação Pública",
+        "author": "Lucas & Luan",
+        "description": "Projeto de grande escala para a rede estadual de educação pública, abrangendo múltiplos estados. Solução robusta atendendo milhares de usuários.",
+        "tags": ["Java", "Spring Boot", "React", "Mobile"]
+      }
+    ]
+  },
+  "differentials": {
+    "badge": "Por que nos escolher",
+    "title": "Nossos Diferenciais",
+    "subtitle": "Mais do que código — entregamos resultado.",
+    "items": [
+      { "title": "5+ Anos de Experiência", "description": "Projetos reais em produção com soluções que funcionam." },
+      { "title": "Código de Qualidade", "description": "Código limpo, documentado e seguindo boas práticas." },
+      { "title": "Entrega no Prazo", "description": "Comprometimento com cronogramas e comunicação constante." },
+      { "title": "Comunicação Ativa", "description": "Atualizações frequentes e transparência em cada etapa." },
+      { "title": "Suporte Pós-entrega", "description": "Acompanhamento após a entrega para garantir seu sucesso." },
+      { "title": "Foco no Cliente", "description": "Entendemos seu negócio para entregar a solução certa." }
+    ]
+  },
+  "contact": {
+    "badge": "Vamos trabalhar juntos",
+    "title": "Entre em Contato",
+    "subtitle": "Tem um projeto em mente? Adoraríamos ouvir sobre ele. Envie uma mensagem e retornamos em até 24 horas.",
+    "name": "Seu nome",
+    "email": "Seu e-mail",
+    "message": "Descreva seu projeto...",
+    "send": "Enviar Mensagem",
+    "sending": "Enviando...",
+    "success": "Mensagem enviada com sucesso! Retornaremos em breve.",
+    "error": "Erro ao enviar. Tente novamente mais tarde."
+  },
+  "footer": {
+    "description": "Transformando ideias em soluções digitais de alto nível.",
+    "rights": "Todos os direitos reservados."
+  }
+}
