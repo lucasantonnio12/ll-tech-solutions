@@ -108,14 +108,9 @@
   "contact": {
     "badge": "Let's work together",
     "title": "Get in Touch",
-    "subtitle": "Have a project in mind? We'd love to hear about it. Send us a message and we'll get back to you within 24 hours.",
-    "name": "Your name",
-    "email": "Your email",
-    "message": "Describe your project...",
-    "send": "Send Message",
-    "sending": "Sending...",
-    "success": "Message sent successfully! We'll get back to you soon.",
-    "error": "Error sending. Please try again later."
+    "subtitle": "Have a project in mind? We'd love to hear about it. Reach out via our emails or check out our Workana profile.",
+    "emailTitle": "Our emails",
+    "workana": "View Workana profile"
   },
   "footer": {
     "description": "Transforming ideas into top-level digital solutions.",

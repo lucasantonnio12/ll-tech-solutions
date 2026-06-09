@@ -108,14 +108,9 @@
   "contact": {
     "badge": "Vamos trabalhar juntos",
     "title": "Entre em Contato",
-    "subtitle": "Tem um projeto em mente? Adoraríamos ouvir sobre ele. Envie uma mensagem e retornamos em até 24 horas.",
-    "name": "Seu nome",
-    "email": "Seu e-mail",
-    "message": "Descreva seu projeto...",
-    "send": "Enviar Mensagem",
-    "sending": "Enviando...",
-    "success": "Mensagem enviada com sucesso! Retornaremos em breve.",
-    "error": "Erro ao enviar. Tente novamente mais tarde."
+    "subtitle": "Tem um projeto em mente? Adoraríamos ouvir sobre ele. Fale com a gente pelos nossos e-mails ou confira nosso perfil na Workana.",
+    "emailTitle": "Nossos e-mails",
+    "workana": "Ver perfil na Workana"
   },
   "footer": {
     "description": "Transformando ideias em soluções digitais de alto nível.",
